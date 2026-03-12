@@ -1,0 +1,9 @@
+# ログDB（実行時に自動生成）
+anonymize_log.db
+
+# バックアップ
+*.bak
+
+# Python
+__pycache__/
+*.pyc
