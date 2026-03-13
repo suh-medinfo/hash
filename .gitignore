@@ -4,6 +4,9 @@ anonymize_log.db
 # バックアップ
 *.bak
 
+# 引き継ぎ書（ローカル用）
+HANDOVER.md
+
 # Python
 __pycache__/
 *.pyc
